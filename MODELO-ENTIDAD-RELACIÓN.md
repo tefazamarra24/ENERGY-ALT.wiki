@@ -1,0 +1,1 @@
+![Modelo entidad relación](https://i.postimg.cc/7P3kyF9f/MODELO-ENTIDAD-RELACI-N.png)
