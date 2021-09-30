@@ -1,0 +1,1 @@
+![Diagrama de pescado](https://i.postimg.cc/L4Yp0qYB/Diagrama-espina-de-pescado.jpg)
