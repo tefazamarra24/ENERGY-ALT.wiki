@@ -1,1 +1,0 @@
-![Prototipo baja calidad](https://i.postimg.cc/FRs9RmZr/PROTOTIPO-BAJA-CALIDAD.png)
