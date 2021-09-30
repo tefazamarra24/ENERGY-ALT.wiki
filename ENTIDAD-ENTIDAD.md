@@ -1,0 +1,1 @@
+![Entidad-relación](https://i.postimg.cc/9fX3Pbq1/ENTIDAD-RELACI-N.png)
