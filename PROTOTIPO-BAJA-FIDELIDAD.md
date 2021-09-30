@@ -1,0 +1,1 @@
+![Prototipo baja fidelidad](https://i.postimg.cc/wjm5fYDj/PROTOTIPO-BAJA-FIDELIDAD.png)
