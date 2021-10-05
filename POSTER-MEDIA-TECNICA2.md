@@ -1,0 +1,1 @@
+[[poster-medis-tecnica.png](https://postimg.cc/Hc2vtLXQ)](Poster media tecnica)
