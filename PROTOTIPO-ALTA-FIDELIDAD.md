@@ -1,0 +1,1 @@
+![Alta fidelidad](https://i.postimg.cc/BQBmXNs4/ALTA-FIDELIDAD.png)
