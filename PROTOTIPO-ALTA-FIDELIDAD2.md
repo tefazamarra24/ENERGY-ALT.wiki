@@ -1,1 +1,0 @@
-[https://i.postimg.cc/gjJ28N5Q/ALTA-FIDELIDAD2.png](Prototipo alta fidelidad2)
